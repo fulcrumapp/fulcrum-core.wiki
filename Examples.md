@@ -15,4 +15,20 @@ client.forms.find(formId)
       console.log(`Data Name: ${entry[0]}, Key: ${entry[1].key}`);
     });
   });
+
+/*
+Data Name: park_name, Key: af72
+Data Name: operator, Key: 483d
+Data Name: type_of_facility, Key: cff4
+Data Name: contact_info, Key: 6d7a
+Data Name: address, Key: 0fd9
+Data Name: operating_hours, Key: 6427
+Data Name: park_features, Key: 4ccf
+Data Name: park_name_1, Key: 3160
+Data Name: feature_type, Key: f79c
+Data Name: photos, Key: 0fe3
+Data Name: status, Key: 4cf8
+Data Name: issue_comment, Key: 335a
+Data Name: park_photos, Key: 5dcd
+*/
 ```
