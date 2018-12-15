@@ -32,3 +32,35 @@ Data Name: issue_comment, Key: 335a
 Data Name: park_photos, Key: 5dcd
 */
 ```
+
+### Like the above example with added cli prompting for your `API key` and `Form-id` using [inquirer.js](https://github.com/SBoudrias/Inquirer.js/)
+
+```
+const { Client } = require('fulcrum-app');
+const { Form } = require('fulcrum-core');
+const inquirer = require('inquirer')
+
+var questions = [{
+  type: 'input',
+  name: 'api',
+  message: "What's your api key?",
+},{
+  type: 'input',
+  name: 'form-id',
+  message: "What's the form-id?",
+}]
+
+
+inquirer.prompt(questions).then(answers => {
+  const client = new Client(answers['api']);
+  const formId = answers['form-id'];
+  
+  client.forms.find(formId)
+  .then((rawForm) => {
+    const form = new Form(rawForm);
+    Object.entries(form.elementsByDataName).forEach((entry) => {
+      console.log(`Data Name: ${entry[0]}, Key: ${entry[1].key}`);
+    });
+  });
+});
+```
