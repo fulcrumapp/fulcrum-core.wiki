@@ -41,7 +41,7 @@ const { Form } = require('fulcrum-core');
 const inquirer = require('inquirer')
 
 var questions = [{
-  type: 'input',
+  type: 'password',
   name: 'api',
   message: "What's your api key?",
 },{
