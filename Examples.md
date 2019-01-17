@@ -36,6 +36,11 @@ Data Name: park_photos, Key: 5dcd
 ### Like the above example with added cli prompting for your `API key` and `Form-id` using [inquirer.js](https://github.com/SBoudrias/Inquirer.js/)
 
 ```
+// npm install fulcrum-app
+// npm install fulcrum-core
+// npm install inquirer
+// paste this snippet into a file named `app.js` and run it like: `node app.js`
+
 const { Client } = require('fulcrum-app');
 const { Form } = require('fulcrum-core');
 const inquirer = require('inquirer')
